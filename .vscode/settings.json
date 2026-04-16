@@ -1,0 +1,12 @@
+{
+    "editor.tokenColorCustomizations": {
+  "textMateRules": [
+    {
+      "scope": "comment.block.html",
+      "settings": {
+        "foreground": "#ff8800"
+      }
+    }
+  ]
+}
+}
